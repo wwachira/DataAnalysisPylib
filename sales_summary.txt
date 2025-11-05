@@ -1,0 +1,40 @@
+
+SALES ANALYSIS SUMMARY REPORT
+Generated on: 2025-10-16 13:20:22
+============================================================
+
+📊 DATASET OVERVIEW:
+• Analysis Period: 2024-01-15 to 2024-01-21
+• Total Transactions: 14
+• Sales Representatives: John Smith, Sarah Johnson, Mike Brown, Lisa Davis
+• Regions: North, South, East, West
+• Models: Model X, Model Y, Model Z
+• Colors: Black, White, Blue, Red
+
+💰 KEY FINANCIAL METRICS:
+• Total Revenue: $86,400.00
+• Total Quantity Sold: 74 units
+• Average Revenue per Transaction: $6,171.43
+• Average Price per Unit: $1,214.29
+
+🏆 PERFORMANCE HIGHLIGHTS:
+• Best-selling Model: Model X (33 units)
+• Best-selling Color: Black (24 units)
+• Top Sales Representative: John Smith ($27,200.00)
+• Best Performing Region: North ($27,200.00)
+• Highest Revenue Day: 2024-01-21 ($17,400.00)
+
+📈 MODEL PERFORMANCE:
+------------------------------
+• Model X: 33 units, $33,000.00 revenue (avg $1,000.00/unit)
+• Model Y: 27 units, $32,400.00 revenue (avg $1,200.00/unit)
+• Model Z: 14 units, $21,000.00 revenue (avg $1,500.00/unit)
+
+👤 SALES REP PERFORMANCE:
+------------------------------• John Smith: $27,200.00 revenue, 24 units sold
+• Sarah Johnson: $24,500.00 revenue, 21 units sold
+• Mike Brown: $17,200.00 revenue, 15 units sold
+• Lisa Davis: $17,500.00 revenue, 14 units sold
+
+📋 Detailed data available in: sales_data.csv
+📊 Charts saved as: sales_analysis_charts.png
